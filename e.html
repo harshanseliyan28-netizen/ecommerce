@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TrendyTech Store</title>
+  <link rel="stylesheet" href="e.css" />
+</head>
+<body>
+  <header>
+    <h1>🛍️ TrendyTech</h1>
+    <input id="search" type="text" placeholder="🔍 Search products..." />
+    <button id="cart-btn">🧺 Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <nav id="tags">
+    <span data-cat="All">All</span>
+    <span data-cat="Laptop">Laptops</span>
+    <span data-cat="Phone">Phones</span>
+    <span data-cat="Accessories">Accessories</span>
+    <span data-cat="Audio">Audio</span>
+    <span data-cat="Wearable">Wearables</span>
+  </nav>
+
+  <main>
+    <section id="product-list" class="grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Cart modal -->
+  <div id="cart-modal" class="modal hidden" aria-hidden="true">
+    <div class="cart-container">
+      <h2>Your Cart 🧺</h2>
+      <div id="cart-items"></div>
+      <p id="total"></p>
+      <div class="cart-actions">
+        <button id="checkout-btn">Checkout</button>
+        <button id="close-cart">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="e.js"></script>
+</body>
+
+</html>
